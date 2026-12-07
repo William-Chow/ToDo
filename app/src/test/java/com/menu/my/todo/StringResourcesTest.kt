@@ -5,39 +5,52 @@ import org.junit.Test
 import org.junit.Assert.*
 
 import java.io.File
-import java.text.SimpleDateFormat
-import java.util.Date
+import java.time.LocalDate
+import java.time.format.DateTimeFormatter
 import java.util.Locale
 import javax.xml.parsers.DocumentBuilderFactory
 import org.w3c.dom.Element
 
 /**
- * The English and Chinese string files, read as files.
+ * The string files, read as files.
  *
- * Lint already fails the build over a string one language has and the other does not. What it does
- * not look at is that four of them are SimpleDateFormat patterns, which only fail when a row or the
- * editor formats a date with them — on the device, in that language. And the per-app language list
- * in locales_config.xml is a separate file that nothing ties to the translations it offers.
+ * Lint already fails the build over a string one language has and another does not. What it does
+ * not look at is that the date header is a DateTimeFormatter pattern, which only fails when Today
+ * formats a date with it — on the device, in that language. And the per-app language list in
+ * locales_config.xml is a separate file that nothing ties to the translations it offers.
  */
 class StringResourcesTest {
 
     private val english = strings("values")
-    private val chinese = strings("values-zh")
+    private val translations = mapOf(
+        Locale.forLanguageTag("ms") to strings("values-ms"),
+        Locale.SIMPLIFIED_CHINESE to strings("values-zh"),
+        Locale.forLanguageTag("pt-BR") to strings("values-pt"),
+        Locale.forLanguageTag("es-AR") to strings("values-es")
+    )
 
     @Test
-    fun bothLanguagesNameTheSameStrings() {
-        assertEquals(english.keys - UNTRANSLATED, chinese.keys)
+    fun everyLanguageNamesTheSameStrings() {
+        for ((locale, strings) in translations) {
+            assertEquals("strings in $locale", english.keys - UNTRANSLATED, strings.keys)
+        }
     }
 
     @Test
-    fun everyDatePatternFormatsInItsOwnLanguage() {
-        val sample = Date(1_788_000_000_000L)
-        for ((language, strings) in listOf(Locale.ENGLISH to english, Locale.SIMPLIFIED_CHINESE to chinese)) {
-            for (name in DATE_PATTERNS) {
-                val pattern = strings.getValue(name)
-                val formatted = runCatching { SimpleDateFormat(pattern, language).format(sample) }
-                assertTrue("$name in $language: \"$pattern\"", formatted.isSuccess && formatted.getOrThrow().isNotBlank())
-            }
+    fun everyLanguageNamesTheSamePlurals() {
+        val englishPlurals = plurals("values")
+        for (folder in listOf("values-ms", "values-zh", "values-pt", "values-es")) {
+            assertEquals("plurals in $folder", englishPlurals, plurals(folder))
+        }
+    }
+
+    @Test
+    fun theDateHeaderFormatsInEveryLanguage() {
+        val day = LocalDate.of(2026, 12, 9)
+        for ((locale, strings) in translations + (Locale.ENGLISH to english)) {
+            val pattern = strings.getValue("date_header_pattern")
+            val formatted = runCatching { day.format(DateTimeFormatter.ofPattern(pattern, locale)) }
+            assertTrue("$locale: \"$pattern\"", formatted.isSuccess && formatted.getOrThrow().isNotBlank())
         }
     }
 
@@ -47,11 +60,14 @@ class StringResourcesTest {
             .map { it.getAttribute("android:name").substringBefore('-') }
             .toSet()
 
-        assertEquals(setOf("en", "zh"), offered)
+        assertEquals(setOf("en", "ms", "zh", "pt", "es"), offered)
     }
 
     private fun strings(folder: String): Map<String, String> =
         elements(File(RES, "$folder/strings.xml"), "string").associate { it.getAttribute("name") to it.textContent }
+
+    private fun plurals(folder: String): Set<String> =
+        elements(File(RES, "$folder/strings.xml"), "plurals").map { it.getAttribute("name") }.toSet()
 
     private fun elements(file: File, tag: String): List<Element> {
         val document = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(file)
@@ -64,5 +80,3 @@ class StringResourcesTest {
 private val RES = File("src/main/res")
 
 private val UNTRANSLATED = setOf("app_name")
-
-private val DATE_PATTERNS = listOf("date_format_short", "date_format_full", "time_format", "date_time_format")

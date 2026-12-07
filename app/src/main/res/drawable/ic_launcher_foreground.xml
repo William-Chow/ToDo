@@ -1,46 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- A house with a tick cut out of it, and a sparkle: a clean home. The tick is a hole (evenOdd), so
+     the background shows through it here and the same shape works as the monochrome icon. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-
-    <!-- checkbox 1 (outlined rounded square) -->
     <path
-        android:strokeColor="#FFFFFFFF"
-        android:strokeWidth="3"
-        android:fillColor="#00000000"
-        android:pathData="M35,32.5 h5 a3,3 0 0 1 3,3 v5 a3,3 0 0 1 -3,3 h-5 a3,3 0 0 1 -3,-3 v-5 a3,3 0 0 1 3,-3 z" />
-    <!-- checkbox 2 -->
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M54,31 L79.5,51.2 C81,52.4 80.2,54.5 78.3,54.5 L73,54.5 L73,73 C73,75.2 71.2,77 69,77 L39,77 C36.8,77 35,75.2 35,73 L35,54.5 L29.7,54.5 C27.8,54.5 27,52.4 28.5,51.2 Z M41.96,66.7 L51,75.2 L66.6,59.6 L62.4,55.4 L51,66.8 L46.04,62.3 Z" />
     <path
-        android:strokeColor="#FFFFFFFF"
-        android:strokeWidth="3"
-        android:fillColor="#00000000"
-        android:pathData="M35,48.5 h5 a3,3 0 0 1 3,3 v5 a3,3 0 0 1 -3,3 h-5 a3,3 0 0 1 -3,-3 v-5 a3,3 0 0 1 3,-3 z" />
-    <!-- checkbox 3 -->
-    <path
-        android:strokeColor="#FFFFFFFF"
-        android:strokeWidth="3"
-        android:fillColor="#00000000"
-        android:pathData="M35,64.5 h5 a3,3 0 0 1 3,3 v5 a3,3 0 0 1 -3,3 h-5 a3,3 0 0 1 -3,-3 v-5 a3,3 0 0 1 3,-3 z" />
-
-    <!-- task lines (round-capped bars, varying length) -->
-    <path
-        android:strokeColor="#FFFFFFFF"
-        android:strokeWidth="7"
-        android:strokeLineCap="round"
-        android:fillColor="#00000000"
-        android:pathData="M52.5,38 L73,38" />
-    <path
-        android:strokeColor="#FFFFFFFF"
-        android:strokeWidth="7"
-        android:strokeLineCap="round"
-        android:fillColor="#00000000"
-        android:pathData="M52.5,54 L67,54" />
-    <path
-        android:strokeColor="#FFFFFFFF"
-        android:strokeWidth="7"
-        android:strokeLineCap="round"
-        android:fillColor="#00000000"
-        android:pathData="M52.5,70 L71,70" />
+        android:fillColor="#FFFFE082"
+        android:pathData="M75,28.5 L76.4,32.6 L80.5,34 L76.4,35.4 L75,39.5 L73.6,35.4 L69.5,34 L73.6,32.6 Z" />
 </vector>

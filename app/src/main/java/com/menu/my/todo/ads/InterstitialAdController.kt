@@ -60,10 +60,13 @@ class InterstitialAdController(private val activity: Activity) {
         preload()
     }
 
-    /** Call after a task is saved. Shows an ad only if both rate limits allow it. */
+    /** Call after a chore is saved, once the editor has closed. Shows an ad only if every limit allows it. */
     fun onTaskSaved() {
         savesSinceLastAd++
         if (!AdConsent.canRequestAds) return
+        // Someone setting up their home on the first day saves one chore after another; an ad in
+        // the middle of that is the quickest way to lose them before the plan is even made.
+        if (installedRecently()) return
         val ready = ad ?: return preload()
         val enoughSaves = savesSinceLastAd >= MIN_SAVES_BETWEEN_ADS
         val enoughTime = lastShownAt?.let {
@@ -88,7 +91,13 @@ class InterstitialAdController(private val activity: Activity) {
         ready.show(activity)
     }
 
+    private fun installedRecently(): Boolean = runCatching {
+        val installed = activity.packageManager.getPackageInfo(activity.packageName, 0).firstInstallTime
+        System.currentTimeMillis() - installed < FIRST_DAY_MS
+    }.getOrDefault(false)
+
     private companion object {
+        const val FIRST_DAY_MS = 24 * 60 * 60 * 1000L
         const val MIN_SAVES_BETWEEN_ADS = 3
         // elapsedRealtime is monotonic, so this survives the user changing the clock.
         const val MIN_INTERVAL_MS = 3 * 60 * 1000L

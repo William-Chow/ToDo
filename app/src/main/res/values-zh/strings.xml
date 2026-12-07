@@ -1,92 +1,204 @@
 <resources>
-    <!-- Chinese, for every zh locale. values/strings.xml is the English every other locale gets,
-         and the list of names to keep in step with this one. -->
+    <!-- Main screen -->
+    <string name="tab_today">今天</string>
+    <string name="tab_rooms">房间</string>
+    <string name="action_share">分享今天的清单</string>
+    <string name="action_add_chore">添加家务</string>
+    <string name="action_add_room">添加房间</string>
+    <string name="action_settings">设置</string>
+    <string name="date_header_pattern">M月d日 EEEE</string>
+    <string name="filter_everyone">所有人</string>
+    <string name="section_overdue">已逾期</string>
+    <string name="section_today">今天要做</string>
+    <string name="section_done_today">今天已完成</string>
+    <string name="section_coming_up">接下来 7 天</string>
+    <string name="progress_title">今天的家务</string>
+    <string name="progress_count">%1$d / %2$d</string>
+    <string name="progress_all_done">今天全部完成，真棒！</string>
+    <string name="progress_nothing_due">今天没有要做的家务</string>
+    <string name="all_clear_title">家里井井有条</string>
+    <string name="all_clear_body">今天没有其他要做的了。</string>
+    <string name="empty_title">还没有家务</string>
+    <string name="empty_body">把让家保持整洁的事情加进来吧。</string>
+    <string name="migration_title">你的任务已变成家务</string>
+    <plurals name="migration_body">
+        <item quantity="other">你的 %d 个任务都在「我的任务」房间里。点开就能设置多久做一次。</item>
+    </plurals>
+    <string name="action_got_it">知道了</string>
 
-    <!-- List screen -->
-    <string name="app_bar_title">任务清单</string>
-    <string name="action_sort">排序</string>
-    <string name="sort_manual">手动排序</string>
-    <string name="sort_due_date">按截止日期</string>
-    <string name="sort_priority">按优先级</string>
-    <string name="action_theme">主题</string>
+    <!-- A chore on a list -->
+    <string name="row_done_desc">将 %1$s 标为已完成</string>
+    <string name="row_undo_desc">撤销 %1$s</string>
+    <string name="freq_once">一次</string>
+    <string name="freq_daily">每天</string>
+    <string name="freq_weekly">每周</string>
+    <string name="freq_monthly">每月</string>
+    <plurals name="freq_every_days">
+        <item quantity="other">每 %d 天</item>
+    </plurals>
+    <plurals name="freq_every_weeks">
+        <item quantity="other">每 %d 周</item>
+    </plurals>
+    <plurals name="freq_every_months">
+        <item quantity="other">每 %d 个月</item>
+    </plurals>
+    <string name="due_today">今天</string>
+    <string name="due_tomorrow">明天</string>
+    <plurals name="due_in_days">
+        <item quantity="other">%d 天后</item>
+    </plurals>
+    <plurals name="due_overdue">
+        <item quantity="other">逾期 %d 天</item>
+    </plurals>
+
+    <!-- Rooms -->
+    <plurals name="room_chore_count">
+        <item quantity="other">%d 项家务</item>
+    </plurals>
+    <string name="room_empty">这个房间还没有家务。添加一项，或从下面的建议里挑选。</string>
+    <string name="room_suggestions">快速添加</string>
+    <string name="action_edit_room">编辑房间</string>
+    <string name="action_delete_room">删除房间</string>
+    <string name="field_room_name">房间名称</string>
+    <string name="delete_room_title">删除「%1$s」？</string>
+    <plurals name="delete_room_body">
+        <item quantity="other">里面的 %d 项家务也会一起删除。</item>
+    </plurals>
+
+    <!-- Editor -->
+    <string name="editor_title_add">新家务</string>
+    <string name="editor_title_edit">编辑家务</string>
+    <string name="field_chore_name">家务</string>
+    <string name="field_room">房间</string>
+    <string name="field_repeat">多久一次</string>
+    <string name="repeat_repeats">重复</string>
+    <string name="repeat_every">每</string>
+    <string name="unit_days">天</string>
+    <string name="unit_weeks">周</string>
+    <string name="unit_months">月</string>
+    <string name="repeat_hint">从你做完那天开始算</string>
+    <string name="field_next_due">下次</string>
+    <string name="field_due">日期</string>
+    <string name="field_who">谁来做</string>
+    <string name="who_anyone">谁都行</string>
+    <string name="who_no_people">添加一起住的人，就能分配家务、轮流来做。</string>
+    <string name="action_add_people">添加成员</string>
+    <string name="who_take_turns">轮流</string>
+    <string name="who_take_turns_on">每做完一次就轮到下一个人。</string>
+    <string name="who_take_turns_off">共同负责：他们谁做都可以。</string>
+    <string name="field_note">备注（可选）</string>
+    <string name="delete_chore_title">删除「%1$s」？</string>
+    <string name="action_less">减少</string>
+    <string name="action_more">增加</string>
+    <string name="action_back">返回</string>
+    <string name="action_save">保存</string>
+    <string name="action_delete">删除</string>
+    <string name="action_cancel">取消</string>
+
+    <!-- First run -->
+    <string name="setup_title">来安排你的家吧</string>
+    <string name="setup_body">选出家里的房间，Kemas 会自动填好常见家务和建议频率，让你每天都知道该做什么。之后随时可以修改。</string>
+    <string name="setup_rooms">你家的房间</string>
+    <plurals name="setup_chore_count">
+        <item quantity="other">先从 %d 项家务开始</item>
+    </plurals>
+    <string name="setup_reminder">每日提醒</string>
+    <string name="setup_reminder_at">每天 %1$s</string>
+    <string name="setup_create">生成我的家务表</string>
+    <string name="setup_empty">从空白清单开始</string>
+
+    <!-- Settings -->
+    <string name="settings_household">家庭成员</string>
+    <string name="settings_household_hint">添加一起住的人，然后给他们分配家务，或让他们轮流。</string>
+    <string name="action_add_person">添加成员</string>
+    <string name="rename_person">改名</string>
+    <string name="field_person_name">名字</string>
+    <string name="remove_person_desc">移除 %1$s</string>
+    <string name="settings_reminder">提醒</string>
+    <string name="settings_reminder_daily">每日提醒</string>
+    <string name="settings_reminder_hint">每天一条通知，告诉你今天要做的家务。</string>
+    <string name="settings_reminder_time">时间</string>
+    <string name="settings_appearance">外观</string>
     <string name="theme_system">跟随系统</string>
     <string name="theme_light">浅色</string>
     <string name="theme_dark">深色</string>
-    <string name="theme_dynamic">动态取色</string>
-    <string name="action_more">更多选项</string>
+    <string name="theme_dynamic">壁纸配色</string>
+    <string name="settings_language">应用语言</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_version">版本</string>
     <string name="action_privacy_policy">隐私政策</string>
     <string name="privacy_policy_unavailable">没有可以打开隐私政策的应用。</string>
-    <!-- Reopens the ad consent form; only where that has to be offered. -->
     <string name="action_privacy_options">隐私选项</string>
-    <string name="privacy_options_unavailable">无法打开隐私选项，请稍后再试。</string>
-    <string name="action_add_task">添加任务</string>
-    <string name="search_hint">搜索任务</string>
-    <string name="search_clear">清除搜索</string>
-    <string name="snackbar_task_deleted">已删除任务</string>
-    <string name="snackbar_undo">撤销</string>
-    <string name="today_progress_title">今日进度</string>
-    <string name="today_progress_count">%1$d / %2$d 完成</string>
-    <string name="empty_state_title">这里还没有任务</string>
-    <!-- Debug-only affordance; never shown in a release build. -->
-    <string name="action_ad_inspector">广告检查器</string>
+    <string name="privacy_options_unavailable">暂时无法打开隐私选项，请稍后再试。</string>
+    <string name="reminder_permission_denied">Kemas 的通知已关闭。请在手机设置里打开，才能收到提醒。</string>
 
-    <!-- Categories -->
-    <string name="category_today">今天</string>
-    <string name="category_upcoming">即将</string>
-    <string name="category_completed">已完成</string>
-    <string name="category_all">全部</string>
+    <!-- Sharing today's list -->
+    <string name="share_header">🧹 %1$s 的家务</string>
+    <string name="share_all_done">全部完成！✨</string>
+    <string name="share_footer">来自 Kemas</string>
+    <string name="share_unavailable">没有可以分享的应用。</string>
 
-    <!-- A task row -->
-    <string name="row_delete_desc">删除 %1$s</string>
-    <string name="row_drag_desc">拖动排序 %1$s</string>
-    <string name="priority_high">高</string>
-    <string name="priority_mid">中</string>
-    <string name="priority_low">低</string>
-    <string name="repeat_none">不重复</string>
-    <string name="repeat_daily">每天</string>
-    <string name="repeat_weekly">每周</string>
-    <string name="due_today">今天</string>
-    <string name="due_tomorrow">明天</string>
-    <string name="due_yesterday">昨天</string>
+    <!-- Notification -->
+    <string name="notification_channel_name">每日家务</string>
+    <string name="notification_channel_description">每天一条提醒，列出要做的家务。</string>
+    <plurals name="notification_title">
+        <item quantity="other">今天有 %d 项家务</item>
+    </plurals>
+    <string name="notification_more">还有 %1$d 项</string>
 
-    <!-- Date and time patterns, as SimpleDateFormat takes them. A locale that writes its dates
-         differently overrides these rather than the code that formats with them. -->
-    <string name="date_format_short">M月d日</string>
-    <string name="date_format_full">yyyy年M月d日</string>
-    <string name="time_format">HH:mm</string>
-    <string name="date_time_format">M月d日 HH:mm</string>
+    <!-- Rooms in the starter plan -->
+    <string name="room_kitchen">厨房</string>
+    <string name="room_bathroom">浴室</string>
+    <string name="room_bedroom">卧室</string>
+    <string name="room_living">客厅</string>
+    <string name="room_laundry">洗衣</string>
+    <string name="room_whole_home">全屋</string>
+    <string name="room_garden">花园和阳台</string>
+    <string name="room_car">汽车</string>
+    <string name="room_pets">宠物</string>
+    <string name="room_my_tasks">我的任务</string>
 
-    <!-- Editor screen -->
-    <string name="editor_title_add">新建任务</string>
-    <string name="editor_title_edit">编辑任务</string>
-    <string name="action_back">返回</string>
-    <string name="action_save">保存</string>
-    <string name="field_title">标题</string>
-    <string name="field_description">描述</string>
-    <string name="field_priority">优先级</string>
-    <string name="field_repeat">重复</string>
-    <string name="field_advance_minutes">提前提醒（分钟）</string>
-    <string name="due_date_set">设置截止日期</string>
-    <string name="due_date_value">截止：%1$s</string>
-    <string name="due_date_clear">清除截止日期</string>
-    <string name="reminder_set">设置提醒时间</string>
-    <string name="reminder_value">提醒：%1$s</string>
-    <string name="reminder_clear">清除提醒</string>
-
-    <!-- Shown when a reminder is set but the user would not actually hear it -->
-    <string name="reminder_problem_title">这条提醒可能收不到</string>
-    <string name="reminder_problem_notifications">• 通知权限未开启，提醒将不会显示\n</string>
-    <string name="reminder_problem_exact_alarm">• 精确闹钟权限未开启，提醒可能被延迟\n</string>
-    <string name="reminder_problem_past">• 提醒时间已经过去，这条提醒不会响\n</string>
-    <string name="reminder_problem_prompt_settings">\n是否前往系统设置开启？</string>
-    <string name="reminder_problem_prompt_edit">\n是否返回修改提醒时间？</string>
-    <string name="reminder_problem_open_settings">去设置</string>
-    <string name="reminder_problem_edit">返回修改</string>
-    <string name="reminder_problem_save_anyway">仍然保存</string>
-
-    <!-- Notifications -->
-    <string name="notification_channel_name">任务提醒</string>
-    <string name="notification_default_title">任务提醒</string>
-    <string name="notification_action_done">完成</string>
-    <string name="notification_action_snooze">稍后提醒</string>
+    <!-- Chores in the starter plan -->
+    <string name="chore_wash_dishes">洗碗</string>
+    <string name="chore_wipe_counters">擦灶台和台面</string>
+    <string name="chore_take_out_trash">倒垃圾</string>
+    <string name="chore_clean_sink">刷洗水槽</string>
+    <string name="chore_mop_kitchen">拖厨房地板</string>
+    <string name="chore_clear_fridge">清理冰箱</string>
+    <string name="chore_clean_microwave">清洁微波炉</string>
+    <string name="chore_clean_cooker_hood">清洗抽油烟机</string>
+    <string name="chore_clean_toilet">刷马桶</string>
+    <string name="chore_scrub_shower">刷洗淋浴间和瓷砖</string>
+    <string name="chore_clean_mirror_sink">擦镜子和洗手盆</string>
+    <string name="chore_wash_towels">洗毛巾</string>
+    <string name="chore_clean_drain">清理下水道</string>
+    <string name="chore_make_bed">整理床铺</string>
+    <string name="chore_change_sheets">换床单</string>
+    <string name="chore_dust_surfaces">擦灰尘</string>
+    <string name="chore_sweep_bedroom">扫卧室</string>
+    <string name="chore_wash_pillows">洗枕头</string>
+    <string name="chore_tidy_up">收拾杂物</string>
+    <string name="chore_sweep_floor">扫地</string>
+    <string name="chore_mop_floor">拖地</string>
+    <string name="chore_dust_shelves">擦柜子和电视</string>
+    <string name="chore_clean_fan">清洁吊扇</string>
+    <string name="chore_wash_curtains">洗窗帘</string>
+    <string name="chore_do_laundry">洗衣服</string>
+    <string name="chore_fold_clothes">叠衣服收好</string>
+    <string name="chore_iron_clothes">熨衣服</string>
+    <string name="chore_clean_washer">清洗洗衣机</string>
+    <string name="chore_standing_water">倒掉积水（防蚊）</string>
+    <string name="chore_wipe_switches">擦开关和门把手</string>
+    <string name="chore_clean_aircon">清洗冷气滤网</string>
+    <string name="chore_clean_windows">擦窗户</string>
+    <string name="chore_water_plants">浇花</string>
+    <string name="chore_sweep_porch">扫门廊</string>
+    <string name="chore_cut_grass">剪草</string>
+    <string name="chore_wash_car">洗车</string>
+    <string name="chore_vacuum_car">车内吸尘</string>
+    <string name="chore_check_tyres">检查胎压</string>
+    <string name="chore_pet_water">换宠物的水和饭</string>
+    <string name="chore_litter_box">清猫砂盆</string>
+    <string name="chore_pet_bedding">洗宠物窝</string>
+    <string name="chore_bathe_pet">给宠物洗澡</string>
 </resources>

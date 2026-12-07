@@ -2,8 +2,16 @@ package com.menu.my.todo.ads
 
 import android.util.Log
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
@@ -12,6 +20,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
@@ -25,10 +34,17 @@ import com.google.android.gms.ads.AdView
 import com.google.android.gms.ads.LoadAdError
 
 /**
- * A standard 320x50 banner, centered in the width it is given.
+ * The banner, anchored at the very bottom of a screen with nothing tappable beside it.
  *
- * Nothing is drawn until the ad loads, and the slot collapses again if the request fails, so a
- * missing ad (no network, no fill) never leaves an empty gap above the navigation bar.
+ * Up to 1.4 the banner sat flush on top of the bottom navigation bar, with the add button floating
+ * just above it: 2 clicks out of 26 impressions (7.7%), several times a normal banner's rate, which is
+ * what mis-taps look like — and what AdMob treats as invalid traffic. Now the screens that carry it
+ * have no bottom bar and no floating button, a divider and a margin set it apart from the list above,
+ * and lists end with padding so their last row never touches it.
+ *
+ * Nothing is drawn until an ad loads, and the slot collapses if the request fails, so a missing ad
+ * leaves no gap. The size is the anchored adaptive one for the screen width, which fills better than
+ * the fixed 320x50.
  */
 @Composable
 fun AdBanner(
@@ -40,9 +56,11 @@ fun AdBanner(
     if (failed) return
 
     val context = LocalContext.current
-    val adView = remember(adUnitId) {
+    val widthDp = LocalConfiguration.current.screenWidthDp
+    val adSize = remember(widthDp) { AdSize.getCurrentOrientationAnchoredAdaptiveBannerAdSize(context, widthDp) }
+    val adView = remember(adUnitId, adSize) {
         AdView(context).apply {
-            setAdSize(AdSize.BANNER)
+            setAdSize(adSize)
             this.adUnitId = adUnitId
             adListener = object : AdListener() {
                 override fun onAdLoaded() {
@@ -79,12 +97,18 @@ fun AdBanner(
         }
     }
 
-    Box(
-        modifier = modifier
-            .fillMaxWidth()
-            .height(if (visible) AdSize.BANNER.height.dp else 0.dp),
-        contentAlignment = Alignment.Center
-    ) {
-        AndroidView(factory = { adView })
+    Surface(color = MaterialTheme.colorScheme.surface, modifier = modifier.fillMaxWidth()) {
+        Column(modifier = Modifier.windowInsetsPadding(WindowInsets.navigationBars)) {
+            if (visible) HorizontalDivider()
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(top = if (visible) 8.dp else 0.dp, bottom = if (visible) 4.dp else 0.dp)
+                    .height(if (visible) adSize.height.dp else 0.dp),
+                contentAlignment = Alignment.Center
+            ) {
+                AndroidView(factory = { adView })
+            }
+        }
     }
 }

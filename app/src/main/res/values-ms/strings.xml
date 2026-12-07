@@ -1,0 +1,204 @@
+<resources>
+    <!-- Main screen -->
+    <string name="tab_today">Hari ini</string>
+    <string name="tab_rooms">Bilik</string>
+    <string name="action_share">Kongsi senarai hari ini</string>
+    <string name="action_add_chore">Tambah kerja</string>
+    <string name="action_add_room">Tambah bilik</string>
+    <string name="action_settings">Tetapan</string>
+    <string name="date_header_pattern">EEEE, d MMMM</string>
+    <string name="filter_everyone">Semua orang</string>
+    <string name="section_overdue">Tertunggak</string>
+    <string name="section_today">Perlu dibuat hari ini</string>
+    <string name="section_done_today">Siap hari ini</string>
+    <string name="section_coming_up">7 hari akan datang</string>
+    <string name="progress_title">Kerja rumah hari ini</string>
+    <string name="progress_count">%1$d / %2$d</string>
+    <string name="progress_all_done">Semua siap hari ini. Syabas!</string>
+    <string name="progress_nothing_due">Tiada kerja hari ini</string>
+    <string name="all_clear_title">Rumah anda terurus</string>
+    <string name="all_clear_body">Tiada kerja lain untuk hari ini.</string>
+    <string name="empty_title">Belum ada kerja rumah</string>
+    <string name="empty_body">Tambah kerja yang membuat rumah anda sentiasa kemas.</string>
+    <string name="migration_title">Tugasan anda kini kerja rumah</string>
+    <plurals name="migration_body">
+        <item quantity="other">%d tugasan anda ada dalam bilik \"Tugasan saya\". Buka untuk tetapkan kekerapannya.</item>
+    </plurals>
+    <string name="action_got_it">Faham</string>
+
+    <!-- A chore on a list -->
+    <string name="row_done_desc">Tandakan %1$s siap</string>
+    <string name="row_undo_desc">Batal %1$s</string>
+    <string name="freq_once">Sekali</string>
+    <string name="freq_daily">Setiap hari</string>
+    <string name="freq_weekly">Setiap minggu</string>
+    <string name="freq_monthly">Setiap bulan</string>
+    <plurals name="freq_every_days">
+        <item quantity="other">Setiap %d hari</item>
+    </plurals>
+    <plurals name="freq_every_weeks">
+        <item quantity="other">Setiap %d minggu</item>
+    </plurals>
+    <plurals name="freq_every_months">
+        <item quantity="other">Setiap %d bulan</item>
+    </plurals>
+    <string name="due_today">Hari ini</string>
+    <string name="due_tomorrow">Esok</string>
+    <plurals name="due_in_days">
+        <item quantity="other">Dalam %d hari</item>
+    </plurals>
+    <plurals name="due_overdue">
+        <item quantity="other">Lewat %d hari</item>
+    </plurals>
+
+    <!-- Rooms -->
+    <plurals name="room_chore_count">
+        <item quantity="other">%d kerja</item>
+    </plurals>
+    <string name="room_empty">Belum ada kerja dalam bilik ini. Tambah satu, atau pilih daripada cadangan di bawah.</string>
+    <string name="room_suggestions">Tambah pantas</string>
+    <string name="action_edit_room">Sunting bilik</string>
+    <string name="action_delete_room">Padam bilik</string>
+    <string name="field_room_name">Nama bilik</string>
+    <string name="delete_room_title">Padam \"%1$s\"?</string>
+    <plurals name="delete_room_body">
+        <item quantity="other">%d kerja di dalamnya juga akan dipadam.</item>
+    </plurals>
+
+    <!-- Editor -->
+    <string name="editor_title_add">Kerja baharu</string>
+    <string name="editor_title_edit">Sunting kerja</string>
+    <string name="field_chore_name">Kerja</string>
+    <string name="field_room">Bilik</string>
+    <string name="field_repeat">Kekerapan</string>
+    <string name="repeat_repeats">Berulang</string>
+    <string name="repeat_every">Setiap</string>
+    <string name="unit_days">Hari</string>
+    <string name="unit_weeks">Minggu</string>
+    <string name="unit_months">Bulan</string>
+    <string name="repeat_hint">dikira dari hari anda membuatnya</string>
+    <string name="field_next_due">Seterusnya</string>
+    <string name="field_due">Tarikh</string>
+    <string name="field_who">Siapa buat</string>
+    <string name="who_anyone">Sesiapa</string>
+    <string name="who_no_people">Tambah orang yang tinggal bersama anda untuk berkongsi kerja dan bergilir-gilir.</string>
+    <string name="action_add_people">Tambah orang</string>
+    <string name="who_take_turns">Bergilir-gilir</string>
+    <string name="who_take_turns_on">Bertukar kepada orang seterusnya setiap kali siap.</string>
+    <string name="who_take_turns_off">Dikongsi: sesiapa antara mereka boleh buat.</string>
+    <string name="field_note">Nota (pilihan)</string>
+    <string name="delete_chore_title">Padam \"%1$s\"?</string>
+    <string name="action_less">Kurang</string>
+    <string name="action_more">Lagi</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_delete">Padam</string>
+    <string name="action_cancel">Batal</string>
+
+    <!-- First run -->
+    <string name="setup_title">Jom susun rumah anda</string>
+    <string name="setup_body">Pilih bilik anda. Kemas akan isi kerja rumah biasa dan kekerapannya, jadi anda sentiasa tahu apa perlu dibuat hari ini. Boleh ubah bila-bila masa.</string>
+    <string name="setup_rooms">Bilik anda</string>
+    <plurals name="setup_chore_count">
+        <item quantity="other">%d kerja untuk bermula</item>
+    </plurals>
+    <string name="setup_reminder">Peringatan harian</string>
+    <string name="setup_reminder_at">Setiap hari pada %1$s</string>
+    <string name="setup_create">Buat jadual saya</string>
+    <string name="setup_empty">Mula dengan senarai kosong</string>
+
+    <!-- Settings -->
+    <string name="settings_household">Isi rumah</string>
+    <string name="settings_household_hint">Tambah orang yang tinggal bersama anda, kemudian beri mereka kerja atau biar mereka bergilir.</string>
+    <string name="action_add_person">Tambah orang</string>
+    <string name="rename_person">Tukar nama</string>
+    <string name="field_person_name">Nama</string>
+    <string name="remove_person_desc">Buang %1$s</string>
+    <string name="settings_reminder">Peringatan</string>
+    <string name="settings_reminder_daily">Peringatan harian</string>
+    <string name="settings_reminder_hint">Satu pemberitahuan sehari tentang kerja yang perlu dibuat.</string>
+    <string name="settings_reminder_time">Masa</string>
+    <string name="settings_appearance">Paparan</string>
+    <string name="theme_system">Ikut sistem</string>
+    <string name="theme_light">Cerah</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="theme_dynamic">Warna kertas dinding</string>
+    <string name="settings_language">Bahasa aplikasi</string>
+    <string name="settings_about">Perihal</string>
+    <string name="settings_version">Versi</string>
+    <string name="action_privacy_policy">Dasar privasi</string>
+    <string name="privacy_policy_unavailable">Tiada aplikasi untuk membuka dasar privasi.</string>
+    <string name="action_privacy_options">Pilihan privasi</string>
+    <string name="privacy_options_unavailable">Tidak dapat membuka pilihan privasi. Cuba lagi nanti.</string>
+    <string name="reminder_permission_denied">Pemberitahuan untuk Kemas dimatikan. Hidupkan dalam tetapan telefon untuk menerima peringatan.</string>
+
+    <!-- Sharing today's list -->
+    <string name="share_header">🧹 Kerja rumah %1$s</string>
+    <string name="share_all_done">Semua siap! ✨</string>
+    <string name="share_footer">Dihantar dari Kemas</string>
+    <string name="share_unavailable">Tiada aplikasi untuk berkongsi.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Kerja rumah harian</string>
+    <string name="notification_channel_description">Satu peringatan sehari tentang kerja rumah yang perlu dibuat.</string>
+    <plurals name="notification_title">
+        <item quantity="other">%d kerja rumah hari ini</item>
+    </plurals>
+    <string name="notification_more">+%1$d lagi</string>
+
+    <!-- Rooms in the starter plan -->
+    <string name="room_kitchen">Dapur</string>
+    <string name="room_bathroom">Bilik air</string>
+    <string name="room_bedroom">Bilik tidur</string>
+    <string name="room_living">Ruang tamu</string>
+    <string name="room_laundry">Dobi</string>
+    <string name="room_whole_home">Seluruh rumah</string>
+    <string name="room_garden">Laman &amp; balkoni</string>
+    <string name="room_car">Kereta</string>
+    <string name="room_pets">Haiwan peliharaan</string>
+    <string name="room_my_tasks">Tugasan saya</string>
+
+    <!-- Chores in the starter plan -->
+    <string name="chore_wash_dishes">Basuh pinggan mangkuk</string>
+    <string name="chore_wipe_counters">Lap kaunter &amp; dapur masak</string>
+    <string name="chore_take_out_trash">Buang sampah</string>
+    <string name="chore_clean_sink">Gosok sinki</string>
+    <string name="chore_mop_kitchen">Mop lantai dapur</string>
+    <string name="chore_clear_fridge">Kemas peti sejuk</string>
+    <string name="chore_clean_microwave">Bersihkan ketuhar gelombang mikro</string>
+    <string name="chore_clean_cooker_hood">Cuci hud dapur</string>
+    <string name="chore_clean_toilet">Cuci tandas</string>
+    <string name="chore_scrub_shower">Gosok bilik mandi &amp; jubin</string>
+    <string name="chore_clean_mirror_sink">Lap cermin &amp; sinki</string>
+    <string name="chore_wash_towels">Basuh tuala</string>
+    <string name="chore_clean_drain">Bersihkan longkang</string>
+    <string name="chore_make_bed">Kemas katil</string>
+    <string name="chore_change_sheets">Tukar cadar</string>
+    <string name="chore_dust_surfaces">Lap habuk perabot</string>
+    <string name="chore_sweep_bedroom">Sapu bilik tidur</string>
+    <string name="chore_wash_pillows">Basuh bantal</string>
+    <string name="chore_tidy_up">Kemas barang</string>
+    <string name="chore_sweep_floor">Sapu lantai</string>
+    <string name="chore_mop_floor">Mop lantai</string>
+    <string name="chore_dust_shelves">Lap habuk rak &amp; TV</string>
+    <string name="chore_clean_fan">Cuci kipas siling</string>
+    <string name="chore_wash_curtains">Basuh langsir</string>
+    <string name="chore_do_laundry">Basuh baju</string>
+    <string name="chore_fold_clothes">Lipat &amp; simpan baju</string>
+    <string name="chore_iron_clothes">Gosok baju</string>
+    <string name="chore_clean_washer">Cuci mesin basuh</string>
+    <string name="chore_standing_water">Buang air bertakung (nyamuk)</string>
+    <string name="chore_wipe_switches">Lap suis &amp; tombol pintu</string>
+    <string name="chore_clean_aircon">Cuci penapis aircond</string>
+    <string name="chore_clean_windows">Lap tingkap</string>
+    <string name="chore_water_plants">Siram pokok</string>
+    <string name="chore_sweep_porch">Sapu anjung</string>
+    <string name="chore_cut_grass">Potong rumput</string>
+    <string name="chore_wash_car">Cuci kereta</string>
+    <string name="chore_vacuum_car">Vakum kereta</string>
+    <string name="chore_check_tyres">Periksa angin tayar</string>
+    <string name="chore_pet_water">Tukar air &amp; makanan haiwan</string>
+    <string name="chore_litter_box">Cuci bekas pasir kucing</string>
+    <string name="chore_pet_bedding">Basuh tempat tidur haiwan</string>
+    <string name="chore_bathe_pet">Mandikan haiwan</string>
+</resources>

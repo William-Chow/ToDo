@@ -1,94 +1,221 @@
 <resources>
-    <!-- English, for every locale without its own translation. values-zh/strings.xml holds the
-         Chinese, and must name every string here that is not marked translatable="false". -->
-    <string name="app_name" translatable="false">TO-Do</string>
+    <!-- English is the default. values-ms, values-zh, values-pt and values-es translate every string here
+         that is not marked translatable="false" (StringResourcesTest checks it). -->
+    <string name="app_name" translatable="false">Kemas</string>
 
-    <!-- List screen -->
-    <string name="app_bar_title">Tasks</string>
-    <string name="action_sort">Sort</string>
-    <string name="sort_manual">Manual order</string>
-    <string name="sort_due_date">By due date</string>
-    <string name="sort_priority">By priority</string>
-    <string name="action_theme">Theme</string>
+    <!-- Main screen -->
+    <string name="tab_today">Today</string>
+    <string name="tab_rooms">Rooms</string>
+    <string name="action_share">Share today\'s list</string>
+    <string name="action_add_chore">Add chore</string>
+    <string name="action_add_room">Add room</string>
+    <string name="action_settings">Settings</string>
+    <!-- The date under the app name. A java.time DateTimeFormatter pattern. -->
+    <string name="date_header_pattern">EEEE, d MMMM</string>
+    <string name="filter_everyone">Everyone</string>
+    <string name="section_overdue">Overdue</string>
+    <string name="section_today">Due today</string>
+    <string name="section_done_today">Done today</string>
+    <string name="section_coming_up">Next 7 days</string>
+    <string name="progress_title">Today\'s chores</string>
+    <string name="progress_count">%1$d / %2$d</string>
+    <string name="progress_all_done">All done for today. Nice work!</string>
+    <string name="progress_nothing_due">Nothing due today</string>
+    <string name="all_clear_title">Your home is on track</string>
+    <string name="all_clear_body">Nothing else is due today.</string>
+    <string name="empty_title">No chores yet</string>
+    <string name="empty_body">Add the jobs that keep your home running.</string>
+    <string name="migration_title">Your tasks are now chores</string>
+    <plurals name="migration_body">
+        <item quantity="one">Your %d task is in the room \"My tasks\". Open it to set how often it repeats.</item>
+        <item quantity="other">Your %d tasks are in the room \"My tasks\". Open one to set how often it repeats.</item>
+    </plurals>
+    <string name="action_got_it">Got it</string>
+
+    <!-- A chore on a list -->
+    <string name="row_done_desc">Mark %1$s done</string>
+    <string name="row_undo_desc">Undo %1$s</string>
+    <string name="freq_once">Once</string>
+    <string name="freq_daily">Every day</string>
+    <string name="freq_weekly">Every week</string>
+    <string name="freq_monthly">Every month</string>
+    <plurals name="freq_every_days">
+        <item quantity="one">Every %d day</item>
+        <item quantity="other">Every %d days</item>
+    </plurals>
+    <plurals name="freq_every_weeks">
+        <item quantity="one">Every %d week</item>
+        <item quantity="other">Every %d weeks</item>
+    </plurals>
+    <plurals name="freq_every_months">
+        <item quantity="one">Every %d month</item>
+        <item quantity="other">Every %d months</item>
+    </plurals>
+    <string name="due_today">Today</string>
+    <string name="due_tomorrow">Tomorrow</string>
+    <plurals name="due_in_days">
+        <item quantity="one">In %d day</item>
+        <item quantity="other">In %d days</item>
+    </plurals>
+    <plurals name="due_overdue">
+        <item quantity="one">%d day late</item>
+        <item quantity="other">%d days late</item>
+    </plurals>
+
+    <!-- Rooms -->
+    <plurals name="room_chore_count">
+        <item quantity="one">%d chore</item>
+        <item quantity="other">%d chores</item>
+    </plurals>
+    <string name="room_empty">No chores in this room yet. Add one, or pick from the suggestions below.</string>
+    <string name="room_suggestions">Quick add</string>
+    <string name="action_edit_room">Edit room</string>
+    <string name="action_delete_room">Delete room</string>
+    <string name="field_room_name">Room name</string>
+    <string name="delete_room_title">Delete \"%1$s\"?</string>
+    <plurals name="delete_room_body">
+        <item quantity="one">Its %d chore will be deleted too.</item>
+        <item quantity="other">Its %d chores will be deleted too.</item>
+    </plurals>
+
+    <!-- Editor -->
+    <string name="editor_title_add">New chore</string>
+    <string name="editor_title_edit">Edit chore</string>
+    <string name="field_chore_name">Chore</string>
+    <string name="field_room">Room</string>
+    <string name="field_repeat">How often</string>
+    <string name="repeat_repeats">Repeats</string>
+    <string name="repeat_every">Every</string>
+    <string name="unit_days">Days</string>
+    <string name="unit_weeks">Weeks</string>
+    <string name="unit_months">Months</string>
+    <string name="repeat_hint">counted from the day you do it</string>
+    <string name="field_next_due">Next due</string>
+    <string name="field_due">Due</string>
+    <string name="field_who">Who does it</string>
+    <string name="who_anyone">Anyone</string>
+    <string name="who_no_people">Add the people you live with to share chores and take turns.</string>
+    <string name="action_add_people">Add people</string>
+    <string name="who_take_turns">Take turns</string>
+    <string name="who_take_turns_on">It passes to the next person each time it is done.</string>
+    <string name="who_take_turns_off">Shared: anyone of them can do it.</string>
+    <string name="field_note">Note (optional)</string>
+    <string name="delete_chore_title">Delete \"%1$s\"?</string>
+    <string name="action_less">Less often</string>
+    <string name="action_more">More</string>
+    <string name="action_back">Back</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- First run -->
+    <string name="setup_title">Let\'s set up your home</string>
+    <string name="setup_body">Pick your rooms. Kemas fills in the usual chores and how often to do them, so you always know what needs doing today. Change anything later.</string>
+    <string name="setup_rooms">Your rooms</string>
+    <plurals name="setup_chore_count">
+        <item quantity="one">%d chore to start with</item>
+        <item quantity="other">%d chores to start with</item>
+    </plurals>
+    <string name="setup_reminder">Daily reminder</string>
+    <string name="setup_reminder_at">Every day at %1$s</string>
+    <string name="setup_create">Create my plan</string>
+    <string name="setup_empty">Start with an empty list</string>
+
+    <!-- Settings -->
+    <string name="settings_household">Household</string>
+    <string name="settings_household_hint">Add the people you live with, then give them chores or let them take turns.</string>
+    <string name="action_add_person">Add person</string>
+    <string name="rename_person">Rename</string>
+    <string name="field_person_name">Name</string>
+    <string name="remove_person_desc">Remove %1$s</string>
+    <string name="settings_reminder">Reminder</string>
+    <string name="settings_reminder_daily">Daily reminder</string>
+    <string name="settings_reminder_hint">One notification a day with what is due.</string>
+    <string name="settings_reminder_time">Time</string>
+    <string name="settings_appearance">Appearance</string>
     <string name="theme_system">Follow system</string>
     <string name="theme_light">Light</string>
     <string name="theme_dark">Dark</string>
-    <string name="theme_dynamic">Dynamic color</string>
-    <string name="action_more">More options</string>
+    <string name="theme_dynamic">Wallpaper colours</string>
+    <string name="settings_language">App language</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version</string>
     <string name="action_privacy_policy">Privacy policy</string>
     <string name="privacy_policy_unavailable">No app to open the privacy policy with.</string>
     <!-- Reopens the ad consent form; only where that has to be offered. -->
     <string name="action_privacy_options">Privacy options</string>
     <string name="privacy_options_unavailable">Couldn\'t open privacy options. Try again later.</string>
-    <string name="action_add_task">Add task</string>
-    <string name="search_hint">Search tasks</string>
-    <string name="search_clear">Clear search</string>
-    <string name="snackbar_task_deleted">Task deleted</string>
-    <string name="snackbar_undo">Undo</string>
-    <string name="today_progress_title">Today\'s progress</string>
-    <string name="today_progress_count">Done %1$d / %2$d</string>
-    <string name="empty_state_title">No tasks here yet</string>
-    <!-- Debug-only affordance; never shown in a release build. -->
-    <string name="action_ad_inspector">Ad inspector</string>
+    <string name="reminder_permission_denied">Notifications are off for Kemas. Turn them on in your phone\'s settings to get reminders.</string>
 
-    <!-- Categories -->
-    <string name="category_today">Today</string>
-    <string name="category_upcoming">Upcoming</string>
-    <string name="category_completed">Completed</string>
-    <string name="category_all">All</string>
+    <!-- Sharing today's list -->
+    <string name="share_header">🧹 Chores for %1$s</string>
+    <string name="share_all_done">All done! ✨</string>
+    <string name="share_footer">Sent from Kemas</string>
+    <string name="share_unavailable">No app to share with.</string>
 
-    <!-- A task row -->
-    <string name="row_delete_desc">Delete %1$s</string>
-    <string name="row_drag_desc">Drag to reorder %1$s</string>
-    <string name="priority_high">High</string>
-    <string name="priority_mid">Medium</string>
-    <string name="priority_low">Low</string>
-    <string name="repeat_none">No repeat</string>
-    <string name="repeat_daily">Daily</string>
-    <string name="repeat_weekly">Weekly</string>
-    <string name="due_today">Today</string>
-    <string name="due_tomorrow">Tomorrow</string>
-    <string name="due_yesterday">Yesterday</string>
+    <!-- Notification -->
+    <string name="notification_channel_name">Daily chores</string>
+    <string name="notification_channel_description">One reminder a day with the chores that are due.</string>
+    <plurals name="notification_title">
+        <item quantity="one">%d chore due today</item>
+        <item quantity="other">%d chores due today</item>
+    </plurals>
+    <string name="notification_more">+%1$d more</string>
 
-    <!-- Date and time patterns, as SimpleDateFormat takes them. A locale that writes its dates
-         differently overrides these rather than the code that formats with them. -->
-    <string name="date_format_short">MMM d</string>
-    <string name="date_format_full">MMM d, yyyy</string>
-    <string name="time_format">HH:mm</string>
-    <string name="date_time_format">MMM d, HH:mm</string>
+    <!-- Rooms in the starter plan -->
+    <string name="room_kitchen">Kitchen</string>
+    <string name="room_bathroom">Bathroom</string>
+    <string name="room_bedroom">Bedroom</string>
+    <string name="room_living">Living room</string>
+    <string name="room_laundry">Laundry</string>
+    <string name="room_whole_home">Whole home</string>
+    <string name="room_garden">Garden &amp; balcony</string>
+    <string name="room_car">Car</string>
+    <string name="room_pets">Pets</string>
+    <!-- Where the to-do list of version 1.x ends up. -->
+    <string name="room_my_tasks">My tasks</string>
 
-    <!-- Editor screen -->
-    <string name="editor_title_add">New task</string>
-    <string name="editor_title_edit">Edit task</string>
-    <string name="action_back">Back</string>
-    <string name="action_save">Save</string>
-    <string name="field_title">Title</string>
-    <string name="field_description">Description</string>
-    <string name="field_priority">Priority</string>
-    <string name="field_repeat">Repeat</string>
-    <string name="field_advance_minutes">Remind me early (minutes)</string>
-    <string name="due_date_set">Set due date</string>
-    <string name="due_date_value">Due: %1$s</string>
-    <string name="due_date_clear">Clear due date</string>
-    <string name="reminder_set">Set reminder</string>
-    <string name="reminder_value">Reminder: %1$s</string>
-    <string name="reminder_clear">Clear reminder</string>
-
-    <!-- Shown when a reminder is set but the user would not actually hear it -->
-    <string name="reminder_problem_title">This reminder may not reach you</string>
-    <string name="reminder_problem_notifications">• Notifications are off, so the reminder won\'t be shown\n</string>
-    <string name="reminder_problem_exact_alarm">• Exact alarms are off, so the reminder may be late\n</string>
-    <string name="reminder_problem_past">• The reminder time has already passed, so it won\'t go off\n</string>
-    <string name="reminder_problem_prompt_settings">\nOpen system settings to turn them on?</string>
-    <string name="reminder_problem_prompt_edit">\nGo back and change the reminder time?</string>
-    <string name="reminder_problem_open_settings">Open settings</string>
-    <string name="reminder_problem_edit">Change it</string>
-    <string name="reminder_problem_save_anyway">Save anyway</string>
-
-    <!-- Notifications -->
-    <string name="notification_channel_name">Task reminders</string>
-    <string name="notification_default_title">Task reminder</string>
-    <!-- The reminder notification's buttons. Snooze puts it off for SNOOZE_MINUTES (10). -->
-    <string name="notification_action_done">Done</string>
-    <string name="notification_action_snooze">Snooze</string>
+    <!-- Chores in the starter plan -->
+    <string name="chore_wash_dishes">Wash the dishes</string>
+    <string name="chore_wipe_counters">Wipe counters &amp; stove</string>
+    <string name="chore_take_out_trash">Take out the rubbish</string>
+    <string name="chore_clean_sink">Scrub the sink</string>
+    <string name="chore_mop_kitchen">Mop the kitchen floor</string>
+    <string name="chore_clear_fridge">Clear out the fridge</string>
+    <string name="chore_clean_microwave">Clean the microwave</string>
+    <string name="chore_clean_cooker_hood">Degrease the cooker hood</string>
+    <string name="chore_clean_toilet">Clean the toilet</string>
+    <string name="chore_scrub_shower">Scrub the shower &amp; tiles</string>
+    <string name="chore_clean_mirror_sink">Clean the mirror &amp; basin</string>
+    <string name="chore_wash_towels">Wash the towels</string>
+    <string name="chore_clean_drain">Clear the drains</string>
+    <string name="chore_make_bed">Make the bed</string>
+    <string name="chore_change_sheets">Change the bedsheets</string>
+    <string name="chore_dust_surfaces">Dust the surfaces</string>
+    <string name="chore_sweep_bedroom">Sweep the bedroom</string>
+    <string name="chore_wash_pillows">Wash the pillows</string>
+    <string name="chore_tidy_up">Tidy up</string>
+    <string name="chore_sweep_floor">Sweep the floor</string>
+    <string name="chore_mop_floor">Mop the floor</string>
+    <string name="chore_dust_shelves">Dust shelves &amp; TV</string>
+    <string name="chore_clean_fan">Clean the ceiling fan</string>
+    <string name="chore_wash_curtains">Wash the curtains</string>
+    <string name="chore_do_laundry">Do the laundry</string>
+    <string name="chore_fold_clothes">Fold &amp; put away clothes</string>
+    <string name="chore_iron_clothes">Iron clothes</string>
+    <string name="chore_clean_washer">Clean the washing machine</string>
+    <string name="chore_standing_water">Empty standing water (mosquitoes)</string>
+    <string name="chore_wipe_switches">Wipe switches &amp; door handles</string>
+    <string name="chore_clean_aircon">Clean the aircon filter</string>
+    <string name="chore_clean_windows">Clean the windows</string>
+    <string name="chore_water_plants">Water the plants</string>
+    <string name="chore_sweep_porch">Sweep the porch</string>
+    <string name="chore_cut_grass">Cut the grass</string>
+    <string name="chore_wash_car">Wash the car</string>
+    <string name="chore_vacuum_car">Vacuum the car</string>
+    <string name="chore_check_tyres">Check tyre pressure</string>
+    <string name="chore_pet_water">Fresh water &amp; food bowls</string>
+    <string name="chore_litter_box">Clean the litter box</string>
+    <string name="chore_pet_bedding">Wash the pet bedding</string>
+    <string name="chore_bathe_pet">Bathe the pet</string>
 </resources>

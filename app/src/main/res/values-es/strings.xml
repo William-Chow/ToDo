@@ -1,0 +1,224 @@
+<resources>
+    <!-- Main screen -->
+    <string name="tab_today">Hoy</string>
+    <string name="tab_rooms">Espacios</string>
+    <string name="action_share">Compartir la lista de hoy</string>
+    <string name="action_add_chore">Añadir tarea</string>
+    <string name="action_add_room">Añadir espacio</string>
+    <string name="action_settings">Ajustes</string>
+    <string name="date_header_pattern">EEEE, d \'de\' MMMM</string>
+    <string name="filter_everyone">Todos</string>
+    <string name="section_overdue">Atrasadas</string>
+    <string name="section_today">Para hoy</string>
+    <string name="section_done_today">Hechas hoy</string>
+    <string name="section_coming_up">Próximos 7 días</string>
+    <string name="progress_title">Tareas de hoy</string>
+    <string name="progress_count">%1$d / %2$d</string>
+    <string name="progress_all_done">Todo listo por hoy. ¡Bien hecho!</string>
+    <string name="progress_nothing_due">Nada para hoy</string>
+    <string name="all_clear_title">Tu casa está al día</string>
+    <string name="all_clear_body">No queda nada más para hoy.</string>
+    <string name="empty_title">Aún no hay tareas</string>
+    <string name="empty_body">Añade las tareas que mantienen tu casa en orden.</string>
+    <string name="migration_title">Tus pendientes ahora son tareas del hogar</string>
+    <plurals name="migration_body">
+        <item quantity="one">Tu %d pendiente está en el espacio \"Mis tareas\". Ábrelo para elegir cada cuánto se repite.</item>
+        <item quantity="many">Tus %d pendientes están en el espacio \"Mis tareas\". Abre uno para elegir cada cuánto se repite.</item>
+        <item quantity="other">Tus %d pendientes están en el espacio \"Mis tareas\". Abre uno para elegir cada cuánto se repite.</item>
+    </plurals>
+    <string name="action_got_it">Entendido</string>
+
+    <!-- A chore on a list -->
+    <string name="row_done_desc">Marcar %1$s como hecha</string>
+    <string name="row_undo_desc">Deshacer %1$s</string>
+    <string name="freq_once">Una vez</string>
+    <string name="freq_daily">Cada día</string>
+    <string name="freq_weekly">Cada semana</string>
+    <string name="freq_monthly">Cada mes</string>
+    <plurals name="freq_every_days">
+        <item quantity="one">Cada %d día</item>
+        <item quantity="many">Cada %d días</item>
+        <item quantity="other">Cada %d días</item>
+    </plurals>
+    <plurals name="freq_every_weeks">
+        <item quantity="one">Cada %d semana</item>
+        <item quantity="many">Cada %d semanas</item>
+        <item quantity="other">Cada %d semanas</item>
+    </plurals>
+    <plurals name="freq_every_months">
+        <item quantity="one">Cada %d mes</item>
+        <item quantity="many">Cada %d meses</item>
+        <item quantity="other">Cada %d meses</item>
+    </plurals>
+    <string name="due_today">Hoy</string>
+    <string name="due_tomorrow">Mañana</string>
+    <plurals name="due_in_days">
+        <item quantity="one">En %d día</item>
+        <item quantity="many">En %d días</item>
+        <item quantity="other">En %d días</item>
+    </plurals>
+    <plurals name="due_overdue">
+        <item quantity="one">%d día de retraso</item>
+        <item quantity="many">%d días de retraso</item>
+        <item quantity="other">%d días de retraso</item>
+    </plurals>
+
+    <!-- Rooms -->
+    <plurals name="room_chore_count">
+        <item quantity="one">%d tarea</item>
+        <item quantity="many">%d tareas</item>
+        <item quantity="other">%d tareas</item>
+    </plurals>
+    <string name="room_empty">Todavía no hay tareas en este espacio. Añade una o elige entre las sugerencias de abajo.</string>
+    <string name="room_suggestions">Añadir rápido</string>
+    <string name="action_edit_room">Editar espacio</string>
+    <string name="action_delete_room">Eliminar espacio</string>
+    <string name="field_room_name">Nombre del espacio</string>
+    <string name="delete_room_title">¿Eliminar \"%1$s\"?</string>
+    <plurals name="delete_room_body">
+        <item quantity="one">También se eliminará su %d tarea.</item>
+        <item quantity="many">También se eliminarán sus %d tareas.</item>
+        <item quantity="other">También se eliminarán sus %d tareas.</item>
+    </plurals>
+
+    <!-- Editor -->
+    <string name="editor_title_add">Nueva tarea</string>
+    <string name="editor_title_edit">Editar tarea</string>
+    <string name="field_chore_name">Tarea</string>
+    <string name="field_room">Espacio</string>
+    <string name="field_repeat">Cada cuánto</string>
+    <string name="repeat_repeats">Se repite</string>
+    <string name="repeat_every">Cada</string>
+    <string name="unit_days">Días</string>
+    <string name="unit_weeks">Semanas</string>
+    <string name="unit_months">Meses</string>
+    <string name="repeat_hint">contando desde el día en que la haces</string>
+    <string name="field_next_due">Próxima vez</string>
+    <string name="field_due">Fecha</string>
+    <string name="field_who">Quién la hace</string>
+    <string name="who_anyone">Cualquiera</string>
+    <string name="who_no_people">Añade a las personas con las que vives para repartir tareas y turnarse.</string>
+    <string name="action_add_people">Añadir personas</string>
+    <string name="who_take_turns">Por turnos</string>
+    <string name="who_take_turns_on">Pasa a la siguiente persona cada vez que se hace.</string>
+    <string name="who_take_turns_off">Compartida: cualquiera de ellos puede hacerla.</string>
+    <string name="field_note">Nota (opcional)</string>
+    <string name="delete_chore_title">¿Eliminar \"%1$s\"?</string>
+    <string name="action_less">Menos</string>
+    <string name="action_more">Más</string>
+    <string name="action_back">Atrás</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_cancel">Cancelar</string>
+
+    <!-- First run -->
+    <string name="setup_title">Organicemos tu casa</string>
+    <string name="setup_body">Elige tus espacios. Kemas añade las tareas de siempre y cada cuánto hacerlas, para que sepas qué toca hoy. Cambia lo que quieras después.</string>
+    <string name="setup_rooms">Tus espacios</string>
+    <plurals name="setup_chore_count">
+        <item quantity="one">%d tarea para empezar</item>
+        <item quantity="many">%d tareas para empezar</item>
+        <item quantity="other">%d tareas para empezar</item>
+    </plurals>
+    <string name="setup_reminder">Recordatorio diario</string>
+    <string name="setup_reminder_at">Cada día a las %1$s</string>
+    <string name="setup_create">Crear mi plan</string>
+    <string name="setup_empty">Empezar con la lista vacía</string>
+
+    <!-- Settings -->
+    <string name="settings_household">Hogar</string>
+    <string name="settings_household_hint">Añade a las personas con las que vives y dales tareas o deja que se turnen.</string>
+    <string name="action_add_person">Añadir persona</string>
+    <string name="rename_person">Cambiar nombre</string>
+    <string name="field_person_name">Nombre</string>
+    <string name="remove_person_desc">Quitar a %1$s</string>
+    <string name="settings_reminder">Recordatorio</string>
+    <string name="settings_reminder_daily">Recordatorio diario</string>
+    <string name="settings_reminder_hint">Una notificación al día con lo que toca hacer.</string>
+    <string name="settings_reminder_time">Hora</string>
+    <string name="settings_appearance">Apariencia</string>
+    <string name="theme_system">Según el sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="theme_dynamic">Colores del fondo de pantalla</string>
+    <string name="settings_language">Idioma de la app</string>
+    <string name="settings_about">Acerca de</string>
+    <string name="settings_version">Versión</string>
+    <string name="action_privacy_policy">Política de privacidad</string>
+    <string name="privacy_policy_unavailable">No hay ninguna app para abrir la política de privacidad.</string>
+    <string name="action_privacy_options">Opciones de privacidad</string>
+    <string name="privacy_options_unavailable">No se pudieron abrir las opciones de privacidad. Inténtalo más tarde.</string>
+    <string name="reminder_permission_denied">Las notificaciones de Kemas están desactivadas. Actívalas en los ajustes del teléfono para recibir recordatorios.</string>
+
+    <!-- Sharing today's list -->
+    <string name="share_header">🧹 Tareas del %1$s</string>
+    <string name="share_all_done">¡Todo listo! ✨</string>
+    <string name="share_footer">Enviado desde Kemas</string>
+    <string name="share_unavailable">No hay ninguna app para compartir.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Tareas del día</string>
+    <string name="notification_channel_description">Un recordatorio al día con las tareas del hogar pendientes.</string>
+    <plurals name="notification_title">
+        <item quantity="one">%d tarea para hoy</item>
+        <item quantity="many">%d tareas para hoy</item>
+        <item quantity="other">%d tareas para hoy</item>
+    </plurals>
+    <string name="notification_more">+%1$d más</string>
+
+    <!-- Rooms in the starter plan -->
+    <string name="room_kitchen">Cocina</string>
+    <string name="room_bathroom">Baño</string>
+    <string name="room_bedroom">Dormitorio</string>
+    <string name="room_living">Sala</string>
+    <string name="room_laundry">Lavadero</string>
+    <string name="room_whole_home">Toda la casa</string>
+    <string name="room_garden">Jardín y balcón</string>
+    <string name="room_car">Auto</string>
+    <string name="room_pets">Mascotas</string>
+    <string name="room_my_tasks">Mis tareas</string>
+
+    <!-- Chores in the starter plan -->
+    <string name="chore_wash_dishes">Lavar los platos</string>
+    <string name="chore_wipe_counters">Limpiar la mesada y la cocina</string>
+    <string name="chore_take_out_trash">Sacar la basura</string>
+    <string name="chore_clean_sink">Fregar la pileta</string>
+    <string name="chore_mop_kitchen">Trapear el piso de la cocina</string>
+    <string name="chore_clear_fridge">Ordenar la heladera</string>
+    <string name="chore_clean_microwave">Limpiar el microondas</string>
+    <string name="chore_clean_cooker_hood">Desengrasar la campana</string>
+    <string name="chore_clean_toilet">Limpiar el inodoro</string>
+    <string name="chore_scrub_shower">Fregar la ducha y los azulejos</string>
+    <string name="chore_clean_mirror_sink">Limpiar el espejo y el lavabo</string>
+    <string name="chore_wash_towels">Lavar las toallas</string>
+    <string name="chore_clean_drain">Destapar los desagües</string>
+    <string name="chore_make_bed">Hacer la cama</string>
+    <string name="chore_change_sheets">Cambiar las sábanas</string>
+    <string name="chore_dust_surfaces">Quitar el polvo de los muebles</string>
+    <string name="chore_sweep_bedroom">Barrer el dormitorio</string>
+    <string name="chore_wash_pillows">Lavar las almohadas</string>
+    <string name="chore_tidy_up">Ordenar</string>
+    <string name="chore_sweep_floor">Barrer el piso</string>
+    <string name="chore_mop_floor">Trapear el piso</string>
+    <string name="chore_dust_shelves">Quitar el polvo a estantes y TV</string>
+    <string name="chore_clean_fan">Limpiar el ventilador de techo</string>
+    <string name="chore_wash_curtains">Lavar las cortinas</string>
+    <string name="chore_do_laundry">Lavar la ropa</string>
+    <string name="chore_fold_clothes">Doblar y guardar la ropa</string>
+    <string name="chore_iron_clothes">Planchar la ropa</string>
+    <string name="chore_clean_washer">Limpiar el lavarropas</string>
+    <string name="chore_standing_water">Vaciar agua estancada (mosquitos)</string>
+    <string name="chore_wipe_switches">Limpiar interruptores y picaportes</string>
+    <string name="chore_clean_aircon">Limpiar el filtro del aire acondicionado</string>
+    <string name="chore_clean_windows">Limpiar los vidrios</string>
+    <string name="chore_water_plants">Regar las plantas</string>
+    <string name="chore_sweep_porch">Barrer la entrada</string>
+    <string name="chore_cut_grass">Cortar el pasto</string>
+    <string name="chore_wash_car">Lavar el auto</string>
+    <string name="chore_vacuum_car">Aspirar el auto</string>
+    <string name="chore_check_tyres">Revisar la presión de las ruedas</string>
+    <string name="chore_pet_water">Cambiar agua y comida de la mascota</string>
+    <string name="chore_litter_box">Limpiar el arenero</string>
+    <string name="chore_pet_bedding">Lavar la cama de la mascota</string>
+    <string name="chore_bathe_pet">Bañar a la mascota</string>
+</resources>
