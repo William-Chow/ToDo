@@ -31,10 +31,8 @@ Chore/cleaning-schedule apps are a proven niche (Tody, Sweepy 1M+ each) and sear
   and kept, daily digest alarm scheduled (dumpsys alarm).
 
 ## Left / ideas
-- Store contact details still show a phone number. The user approved clearing it, but the
-  "Save and publish" click was blocked by Claude Code's permission check, so it was not saved. The user
-  does it: Store settings → Store listing contact details → empty Phone → "Save and publish"
-  (publishes immediately, no review).
+- Store contact details: phone number is empty as of 2026-12-09 (checked in Store settings; only email
+  and website are shown).
 - After approval: the AdMob app is still named "ToDo" (optional rename to Kemas).
 - After 2.0 is live: watch store conversion per language for 4 weeks; consider id (Indonesia) next.
 - Store text and graphics live in `store/` (`listing.md` is the source of truth).
