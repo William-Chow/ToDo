@@ -195,7 +195,7 @@ Gratis, con anuncios.
 
 ## Release notes (2.1)
 
-Draft 2026-12-10, waiting for the user's OK. Only change: the banner moved to a new ad unit.
+Approved by the user and sent for review with release 8 (2.1) on 2026-12-10. Only change: the banner moved to a new ad unit.
 
 - en-US: Small improvements and fixes.
 - ms: Penambahbaikan kecil dan pembetulan.
