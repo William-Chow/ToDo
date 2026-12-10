@@ -193,6 +193,16 @@ PRIVADO Y SIN CONEXIÓN
 
 Gratis, con anuncios.
 
+## Release notes (2.1)
+
+Draft 2026-12-10, waiting for the user's OK. Only change: the banner moved to a new ad unit.
+
+- en-US: Small improvements and fixes.
+- ms: Penambahbaikan kecil dan pembetulan.
+- zh-CN: 小幅改进和修正。
+- pt-BR: Pequenas melhorias e correções.
+- es-419: Pequeñas mejoras y correcciones.
+
 ## Release notes (2.0)
 
 - en-US: ToDo is now Kemas, a house chore & cleaning planner. Pick your rooms and get a ready-made cleaning schedule. Chores repeat from the day you do them. Share chores with family or take turns, and send today's list to WhatsApp. One daily reminder at your chosen time. Now in Malay, Chinese, Portuguese and Spanish. Your old tasks are kept in "My tasks".

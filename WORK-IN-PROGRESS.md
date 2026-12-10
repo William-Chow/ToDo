@@ -18,8 +18,9 @@ Chore/cleaning-schedule apps are a proven niche (Tody, Sweepy 1M+ each) and sear
 - Play: listing in en-US, ms, zh-CN, pt-BR, es-419 (text, icon, feature graphic and 5 screenshots each),
   category House & Home, production release 7 (2.0, full rollout) with notes in all five languages.
   **Sent for review 2026-12-09** (12 changes). Managed publishing is off, so it goes live on approval.
-- AdMob: app Ready, ad serving enabled, Play store linked; release uses banner /2403188045 and
-  interstitial /1951958027 (test units only in debug builds).
+- AdMob: app Ready, ad serving enabled, Play store linked; 2.0 release uses banner /2403188045 and
+  interstitial /1951958027 (test units only in debug builds). From 2.1 the banner is the new unit
+  "Banner 2.1" /8074595704 (created 2026-12-10); the old banner unit stays until 2.1 has spread.
 
 ## Testing done
 - Unit tests: 26/26.

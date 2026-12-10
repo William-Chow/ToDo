@@ -16,7 +16,7 @@ object AdConfig {
     private const val TEST_BANNER = "ca-app-pub-3940256099942544/6300978111"
     private const val TEST_INTERSTITIAL = "ca-app-pub-3940256099942544/1033173712"
 
-    private const val LIVE_BANNER = "ca-app-pub-4541063798492496/2403188045"
+    private const val LIVE_BANNER = "ca-app-pub-4541063798492496/8074595704"
     private const val LIVE_INTERSTITIAL = "ca-app-pub-4541063798492496/1951958027"
 
     val BANNER_AD_UNIT_ID = if (BuildConfig.DEBUG) TEST_BANNER else LIVE_BANNER
